@@ -283,17 +283,105 @@
 // nested for loops:
 
 
-var restaurantFood = [`biryani`, `korma`, `karahi`];
-var restaurantDrinks = [`pakola`, `colaNext`, `mint lemonade`];
+// var restaurantFood = [`biryani`, `korma`, `karahi`];
+// var restaurantDrinks = [`pakola`, `colaNext`, `mint lemonade`];
 
-for (i = 0; i < restaurantFood.length; i++) {
-  for (j = 0; j < restaurantDrinks.length; j++) {
+// for (i = 0; i < restaurantFood.length; i++) {
+//   for (j = 0; j < restaurantDrinks.length; j++) {
 
-  document.writeln(`hum de rahey hn apko...` + restaurantFood[i] + `ek free drink k sath, jis ka nam he ` + restaurantDrinks[j] + `</br>` )
+//   document.writeln(`hum de rahey hn apko...` + restaurantFood[i] + `ek free drink k sath, jis ka nam he ` + restaurantDrinks[j] + `</br>` )
 
-}     
+// }     
+// }
+
+
+// Objects:
+
+
+// var student = {
+//    name: `usman`,
+//    fatherName: `iqbal`,
+//    age: 17,
+//    batch: 18,
+
+// };
+
+// Array of Objects:
+
+// var students = [{
+//   name: `imran`,
+//   fatherName: `salman`,
+//   age: 17,
+//   batch: 18,
+// }, {
+
+//   name: `imaran`,
+//   fatherName: `qamar`,
+//   age: 15,
+//   batch: 14,
+// }, {
+
+//   name: `shafeeq`,
+//   fatherName: `iqbal`,
+//   age: 16,
+//   batch: 19,
+// }
+// ];
+
+
+
+// Switch case:
+
+var name = prompt(`whats your name?`)
+
+switch (name) {
+
+  case "abdullah":
+    console.log(`welcome adullah on our website`);
+    break;
+  case "hassan":
+    console.log(`welcome Hassan on our website`)
+    break;
+  default:
+    console.log(`Invalid user`)
 
 }
+
+
+
+
+
+// switch (dice) {
+// case 1:
+//   console.log (`you got one`);
+//   break;
+// case 2:
+//   console.log (`you got two`);
+//   break;
+// case 3:
+//   console.log (`you got three`);
+//   break;
+// default:
+//   console.log(`you did not roll the dice`);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
