@@ -332,21 +332,20 @@
 
 // Switch case:
 
-var name = prompt(`whats your name?`)
+// var name = prompt(`whats your name?`)
 
-switch (name) {
+// switch (name) {
 
-  case "abdullah":
-    console.log(`welcome adullah on our website`);
-    break;
-  case "hassan":
-    console.log(`welcome Hassan on our website`)
-    break;
-  default:
-    console.log(`Invalid user`)
+//   case "abdullah":
+//     console.log(`welcome adullah on our website`);
+//     break;
+//   case "hassan":
+//     console.log(`welcome Hassan on our website`)
+//     break;
+//   default:
+//     console.log(`Invalid user`)
 
-}
-
+// }
 
 
 
