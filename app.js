@@ -349,7 +349,6 @@
 
 
 
-
 // switch (dice) {
 // case 1:
 //   console.log (`you got one`);
@@ -366,7 +365,19 @@
 
 
 
+// while loop:
 
+
+var salary = 50000;
+while (salary == true) {
+ 
+  console.log(`I will go to shopping and will spend money`);
+  salary -= 5000
+  console.log(`after shopping, i am left with ${salary}`)
+  if (salary <= 0) {
+  salary = false;
+}
+}
 
 
 
