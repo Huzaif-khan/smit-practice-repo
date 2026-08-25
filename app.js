@@ -368,28 +368,34 @@
 // while loop:
 
 
-var salary = 50000;
-while (salary == true) {
+// var salary = 50000;
+// while (salary == true) {
  
-  console.log(`I will go to shopping and will spend money`);
-  salary -= 5000
-  console.log(`after shopping, i am left with ${salary}`)
-  if (salary <= 0) {
-  salary = false;
-}
-}
+//   console.log(`I will go to shopping and will spend money`);
+//   salary -= 5000
+//   console.log(`after shopping, i am left with ${salary}`)
+//   if (salary <= 0) {
+//   salary = false;
+// }
+// }
 
 
+// do while loop:
+
+// let money = 0;
+
+// do {
+//  console.log(`you have` + money + `dollars`);
+//  money++;
+// } while (money < 10);
 
 
+// var name = "huxaif"
+// console.log( name.length )
 
 
-
-
-
-
-
-
+// var name = "MuhammadHuzaifKhan"
+// console.log(name.slice(0, 8));
 
 
 
